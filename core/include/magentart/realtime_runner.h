@@ -201,6 +201,9 @@ public:
     bool get_audio_embedding(int index, float* out) const {
         return engine_.get_audio_embedding(index, out);
     }
+    bool reblend_musiccoca_tokens(const float* w, int c, const float* p = nullptr, int pc = 0) {
+        return engine_.reblend_musiccoca_tokens(w, c, p, pc);
+    }
     /// @}
 
     /// @name Output control @{
